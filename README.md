@@ -27,9 +27,7 @@
   
 <ul>
   <li>
-    <a href="https://mohammad-ebrahimi-dev.github.io/" target="_blank" rel="noopener noreferrer">
-      رزومه بنده
-    </a>
+
   </li>
 </ul>
 
