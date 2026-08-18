@@ -1,254 +1,261 @@
 <div align="center">
 
-<img src="https://media2.giphy.com/media/GghGKaZ8JeHJx0apQC/giphy.gif" width="700"/>
+<img src="https://media2.giphy.com/media/GghGKaZ8JeHJx0apQC/giphy.gif" width="650"/>
 
-<br/><br/>
+<br>
 
-# محمد امین ابراهیمی
+<h1>Hi, I'm Mohammad Amin 👋</h1>
 
-### Backend Developer
+<h3>Backend Developer | C# | .NET</h3>
 
-**C# • .NET • ASP.NET Core • SQL Server • Microservices**
+<p>
+  I build scalable and maintainable backend services using
+  <strong>ASP.NET Core</strong>, <strong>SQL Server</strong> and
+  <strong>Microservices</strong>.
+</p>
 
-<br/>
+<p>
+  <a href="https://github.com/mohammad-ebrahimi-dev">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+  <a href="https://www.linkedin.com/in/mohammad-ebrahimi-337769284">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
+  <a href="mailto:me7445950@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">
+  </a>
+</p>
 
-<a href="https://github.com/mohammad-ebrahimi-dev">
-<img src="https://img.shields.io/badge/GitHub-mohammad--ebrahimi--dev-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://www.linkedin.com/in/mohammad-ebrahimi-337769284">
-<img src="https://img.shields.io/badge/LinkedIn-Mohammad%20Ebrahimi-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:me7445950@gmail.com">
-<img src="https://img.shields.io/badge/Email-me7445950%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=mohammad-ebrahimi-dev&label=Profile%20Views&color=0e75b6&style=flat"/>
+<img src="https://komarev.com/ghpvc/?username=mohammad-ebrahimi-dev&label=Profile%20Views&color=0e75b6&style=flat">
 
 </div>
 
+<br>
+
 ---
 
-## 👨‍💻 درباره من
+<div align="center">
 
-من **Backend Developer** هستم و تمرکز اصلی من توسعه سرویس‌ها و APIهای Backend با استفاده از **C# و ASP.NET Core** است.
+## ⚡ About Me
 
-تجربه توسعه و نگهداری سیستم‌های سازمانی و بانکی را دارم و در پروژه‌ها روی طراحی و توسعه سرویس‌های **مقیاس‌پذیر، قابل نگهداری و قابل توسعه** تمرکز می‌کنم.
+</div>
 
-در مسیر توسعه Backend با تکنولوژی‌هایی مانند:
+<table align="center">
+<tr>
+<td width="50%">
 
-* C#
+### 👨‍💻 Backend
+
+* C# / .NET
 * ASP.NET Core
-* Web API
+* REST API
 * Entity Framework Core
+* Dapper
+
+</td>
+
+<td width="50%">
+
+### 🏗️ Architecture
+
+* Clean Architecture
+* Microservices
+* CQRS
+* SOLID
+* DRY
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+### 🗄️ Data & Infrastructure
+
 * SQL Server
 * Redis
 * Docker
-* Microservices
-* Clean Architecture
+* Linux
+* Elasticsearch
 
-کار کرده‌ام.
+</td>
 
-همچنین به طراحی و توسعه سیستم‌های **Enterprise** و یادگیری تکنولوژی‌های جدید Backend علاقه‌مندم.
+<td>
 
----
+### 🔐 Other
 
-## 💼 تجربه کاری
+* Authentication
+* Authorization
+* Background Services
+* API Design
+* Performance Optimization
 
-### 🏦 شرکت یاس ارغوانی — زیرمجموعه بانک ملت
+</td>
+</tr>
+</table>
 
-**Backend Developer**
-
-`1404/06/17 — اکنون`
-
-* توسعه و نگهداری نرم‌افزارهای سازمانی
-* طراحی و پیاده‌سازی REST APIهای Backend با ASP.NET Core
-* توسعه سرویس‌های Backend برای سیستم‌های سازمانی
-* بهبود ارتباط بین سرویس‌ها و سیستم‌های مختلف
-* توسعه قابلیت‌های جدید
-* رفع مشکلات و بهبود عملکرد نرم‌افزار
-* توسعه و بهینه‌سازی سرویس‌های Backend با SQL Server و EF Core
-
-### 🏢 شرکت تندیس تهران
-
-**Backend Developer — تمام وقت**
-
-`1403/10/29 — 1404/05/20`
-
-#### پروژه‌های شاخص
-
-**SSO**
-
-توسعه و نگهداری سرویس احراز هویت یکپارچه مبتنی بر معماری Microservices.
-
-**FileManager**
-
-توسعه و بهبود سرویس مدیریت فایل.
-
-**BPMS**
-
-مشارکت در توسعه و پیاده‌سازی قابلیت‌های سیستم مدیریت فرآیندهای کسب‌وکار.
+<br>
 
 ---
-
-## 🛠️ Technical Skills
-
-### Programming Language
-
-<img src="https://skillicons.dev/icons?i=cs" />
-
-**C#**
-
-### Framework
-
-<img src="https://skillicons.dev/icons?i=dotnet" />
-
-**ASP.NET Core**
-
-### Database
-
-**SQL Server**
-
-### ORM
-
-**Entity Framework Core • Dapper**
-
-### Cache
-
-**Redis**
-
-### Architecture
-
-**Clean Architecture • Microservices**
-
-### Design Principles & Patterns
-
-**CQRS • DRY**
-
-### DevOps & Infrastructure
-
-<img src="https://skillicons.dev/icons?i=docker,linux,windows" />
-
-**Docker • Linux • Windows**
-
-### Security
-
-**Authentication • Authorization**
-
-### Other Technologies
-
-**Elasticsearch • Stimulsoft**
-
----
-
-## 🚀 What I Do
-
-```text
-┌─────────────────────────────────────────────┐
-│              Backend Development             │
-├─────────────────────────────────────────────┤
-│                                             │
-│  ASP.NET Core        → REST APIs            │
-│  SQL Server           → Data & Queries       │
-│  EF Core / Dapper     → Data Access          │
-│  Redis                → Caching              │
-│  Microservices        → Distributed Systems  │
-│  Clean Architecture   → Maintainability     │
-│  Docker               → Containerization     │
-│                                             │
-└─────────────────────────────────────────────┘
-```
-
----
-
-## 🔥 Featured Projects
-
-### 📁 File Storage API
-
-Backend service for managing files with ASP.NET Core.
-
-**Technologies:**
-`C#` `ASP.NET Core` `EF Core` `SQL Server` `Docker`
-
----
-
-### 🔗 URL Shortener API
-
-A backend service for creating and managing shortened URLs.
-
-**Technologies:**
-`C#` `ASP.NET Core` `EF Core` `SQL Server`
-
----
-
-### 😊 Smile Project
-
-A web application focused on sending daily motivational messages to users.
-
-🌐 https://www.smiile.ir/
-
-**Technologies:**
-`ASP.NET Core` `SQL Server` `JavaScript`
-
----
-
-## 📊 GitHub
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mohammad-ebrahimi-dev&show_icons=true&theme=tokyonight&hide_border=true" />
+## 🛠️ Tech Stack
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammad-ebrahimi-dev&layout=compact&theme=tokyonight&hide_border=true" />
+<br>
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,vscode,git,github,docker,redis,rabbitmq,postgres,linux&perline=8&theme=dark">
 
 </div>
 
----
-
-## 🎓 Education
-
-**Computer Engineering Student**
-
----
-
-## 🌍 Languages
-
-| Language     | Level        |
-| ------------ | ------------ |
-| 🇮🇷 Persian | Native       |
-| 🇬🇧 English | Intermediate |
-
----
-
-## 📍 Contact
-
-**📧 Email:**
-`me7445950@gmail.com`
-
-**📍 Location:**
-Tehran, Iran
-
-**💻 GitHub:**
-https://github.com/mohammad-ebrahimi-dev
-
-**💼 LinkedIn:**
-https://www.linkedin.com/in/mohammad-ebrahimi-337769284
+<br>
 
 ---
 
 <div align="center">
 
-### 💻 Build. Learn. Improve. Repeat.
+## 💼 Experience
 
-```csharp
-while (true)
-{
-    Learn();
-    Build();
-    Improve();
-}
-```
+</div>
+
+<table align="center">
+<tr>
+<td>
+
+🏦 <strong>Yaasie — Mellat Bank Group</strong>
+
+<br>
+
+<strong>Backend Developer</strong>
+
+<br>
+
+<sub>ASP.NET Core • SQL Server • EF Core • REST API • Enterprise Systems</sub>
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+🏢 <strong>Tandis Tehran</strong>
+
+<br>
+
+<strong>Backend Developer</strong>
+
+<br>
+
+<sub>Microservices • SSO • FileManager • BPMS • Clean Architecture</sub>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+---
+
+<div align="center">
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+
+<td align="center" width="33%">
+
+<h3>📁 FileStorage</h3>
+
+<p>
+File management backend
+</p>
+
+<code>ASP.NET Core</code><br> <code>EF Core</code><br> <code>SQL Server</code>
+
+<br><br>
+
+<a href="https://github.com/mohammad-ebrahimi-dev/FileStorage">
+View Project →
+</a>
+
+</td>
+
+<td align="center" width="33%">
+
+<h3>😊 Smile</h3>
+
+<p>
+Daily motivational message platform
+</p>
+
+<code>ASP.NET Core</code><br> <code>SQL Server</code>
+
+<br><br>
+
+<a href="https://github.com/mohammad-ebrahimi-dev/Smile-Project">
+View Project →
+</a>
+
+</td>
+
+<td align="center" width="33%">
+
+<h3>🔗 URL Shortener</h3>
+
+<p>
+Simple URL shortening API
+</p>
+
+<code>C#</code><br> <code>ASP.NET Core</code>
+
+<br><br>
+
+<a href="https://github.com/mohammad-ebrahimi-dev">
+View Projects →
+</a>
+
+</td>
+
+</tr>
+</table>
+
+</div>
+
+<br>
+
+---
+
+<div align="center">
+
+## 📊 GitHub Stats
+
+<br>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=mohammad-ebrahimi-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammad-ebrahimi-dev&layout=compact&theme=tokyonight&hide_border=true">
+
+</div>
+
+<br>
+
+---
+
+<div align="center">
+
+### 📫 Let's Connect
+
+<a href="mailto:me7445950@gmail.com">
+<img src="https://img.shields.io/badge/Email-me7445950%40gmail.com-red?style=flat-square&logo=gmail">
+</a>
+
+<a href="https://www.linkedin.com/in/mohammad-ebrahimi-337769284">
+<img src="https://img.shields.io/badge/LinkedIn-Mohammad%20Ebrahimi-blue?style=flat-square&logo=linkedin">
+</a>
+
+<br><br>
+
+<sub>💻 Building Backend Systems • 🚀 Learning Every Day</sub>
 
 </div>
