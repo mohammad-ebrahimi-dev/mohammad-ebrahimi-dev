@@ -20,7 +20,7 @@ I build backend applications and RESTful APIs with a focus on maintainability, c
 
 **Yaasie — Mellat Bank Group**  
 *Backend Developer*  
-ASP.NET Core · SQL Server · EF Core · REST APIs · Enterprise Systems
+ASP.NET Core · SQL Server · EF Core · Dapper · Enterprise Systems
 
 **Tandis Tehran**  
 *Backend Developer*  
@@ -37,9 +37,9 @@ Daily motivational message platform · ASP.NET Core · SQL Server
 **[URL Shortener](https://github.com/mohammad-ebrahimi-dev/UrlShortener)**  
 URL shortening API · C# · ASP.NET Core
 
-## GitHub Stats
+## Contribution Graph
 
-<img src="https://github-readme-stats.vercel.app/api?username=mohammad-ebrahimi-dev&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohammad-ebrahimi-dev&theme=github-compact&hide_border=true" alt="GitHub contribution activity graph" />
 
 ## Connect
 
