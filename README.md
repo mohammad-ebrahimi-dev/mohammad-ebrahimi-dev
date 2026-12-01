@@ -29,7 +29,7 @@ Microservices · SSO · File Management · BPMS · Clean Architecture
 ## Featured Projects
 
 **[FileStorage](https://github.com/mohammad-ebrahimi-dev/FileStorage)**  
-File management backend · ASP.NET Core · EF Core · SQL Server
+Google Drive-inspired file storage project
 
 **[Smile](https://github.com/mohammad-ebrahimi-dev/Smile-Project)**  
 Daily motivational message platform · ASP.NET Core · SQL Server
