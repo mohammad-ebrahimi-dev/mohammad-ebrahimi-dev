@@ -32,10 +32,13 @@ Microservices · SSO · File Management · BPMS · Clean Architecture
 Google Drive-inspired file storage project
 
 **[Smile](https://github.com/mohammad-ebrahimi-dev/Smile-Project)**  
-Daily motivational message platform · ASP.NET Core · SQL Server
+Categorized SMS messaging platform · ASP.NET Core · SQL Server
 
 **[URL Shortener](https://github.com/mohammad-ebrahimi-dev/UrlShortener)**  
-URL shortening API · C# · ASP.NET Core
+In-memory URL shortening API with redirect lookup · C# · ASP.NET Core
+
+**[MapsterLite](https://github.com/mohammad-ebrahimi-dev/MapsterLite)**  
+.NET object mapper for matching public properties by name and type
 
 ## Contribution Graph
 
