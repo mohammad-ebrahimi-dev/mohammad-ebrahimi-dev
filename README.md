@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://mohammad-ebrahimi-dev.github.io/">
-    <img src="./profile-logo.svg" width="290" alt="Mohammad Amin — personal brand logo" />
+    <img src="https://raw.githubusercontent.com/mohammad-ebrahimi-dev/mohammad-ebrahimi-dev/master/profile-logo.png" width="290" alt="Mohammad Amin — personal brand logo" />
   </a>
 </p>
 
