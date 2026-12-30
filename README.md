@@ -1,53 +1,51 @@
-# Mohammad Amin Ebrahimi
-
-**Backend Developer | C# | .NET**
-
-I build backend applications and RESTful APIs with a focus on maintainability, clean architecture, and reliable software design.
-
-## Tech Stack
-
-**Backend:** C#, .NET, ASP.NET Core, Entity Framework Core, Dapper
-
-**Architecture:** Clean Architecture, Microservices, CQRS, SOLID
-
-**Data & Infrastructure:** SQL Server, Redis, Docker, Linux, Elasticsearch
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,docker,redis,linux&perline=6" alt=".NET and backend technologies" />
+<p align="center">
+  <a href="https://mohammad-ebrahimi-dev.github.io/">
+    <img src="./profile-logo.svg" width="290" alt="Mohammad Amin — personal brand logo" />
+  </a>
 </p>
 
-## Experience
-
-**Yaasie — Mellat Bank Group**  
-*Backend Developer*  
-ASP.NET Core · SQL Server · EF Core · Dapper · Enterprise Systems
-
-**Tandis Tehran**  
-*Backend Developer*  
-Microservices · SSO · File Management · BPMS · Clean Architecture
-
-## Featured Projects
-
-**[FileStorage](https://github.com/mohammad-ebrahimi-dev/FileStorage)**  
-Google Drive-inspired file storage project
-
-**[Smile](https://github.com/mohammad-ebrahimi-dev/Smile-Project)**  
-Categorized SMS messaging platform · ASP.NET Core · SQL Server
-
-**[URL Shortener](https://github.com/mohammad-ebrahimi-dev/UrlShortener)**  
-In-memory URL shortening API with redirect lookup · C# · ASP.NET Core
-
-**[MapsterLite](https://github.com/mohammad-ebrahimi-dev/MapsterLite)**  
-.NET object mapper for matching public properties by name and type
-
-## Contribution Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohammad-ebrahimi-dev&theme=github-compact&hide_border=true" alt="GitHub contribution activity graph" />
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/mohammad-ebrahimi-337769284) · [Email](mailto:me7445950@gmail.com) · [GitHub](https://github.com/mohammad-ebrahimi-dev)
+<h1 align="center">Mohammad Amin Ebrahimi</h1>
+<p align="center"><strong>Backend Developer · C# · .NET</strong></p>
+<p align="center">
+  <a href="https://mohammad-ebrahimi-dev.github.io/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/mohammad-ebrahimi-dev">LinkedIn</a> ·
+  <a href="mailto:me7445950@gmail.com">Email</a>
+</p>
 
 ---
 
-*Building reliable backend systems, one commit at a time.*
+I build backend applications and RESTful APIs with a focus on **clean architecture, maintainability, and reliable software design**. My development journey started with Django and now centers on C# and .NET.
+
+## Professional Experience
+
+**Yaasie — Mellat Bank Group**  
+Backend Developer  
+ASP.NET Core · SQL Server · Entity Framework Core · Dapper · Enterprise Systems
+
+**Tandis Tehran**  
+Backend Developer  
+Microservices · SSO · File Management · BPMS · Clean Architecture
+
+## Selected Projects
+
+- **[TeamoHub](https://teamohub.ir/)** — Team discovery and collaboration platform with shared workspaces, messaging, and task management.
+- **[Karimi Bedding](https://kalaye-khab-karimii.ir/)** — E-commerce website for bedding and home textiles, with a product catalog, search, shopping cart, and user accounts. Co-developed by Daco and Tara.
+- **[Smile](https://github.com/mohammad-ebrahimi-dev/Smile-Project)** — Categorized SMS messaging platform with one-time-code sign-in and personalized message preferences.
+
+## Open Source Projects
+
+- **[FileStorage](https://github.com/mohammad-ebrahimi-dev/FileStorage)** — Google Drive-inspired file storage project.
+- **[URL Shortener](https://github.com/mohammad-ebrahimi-dev/UrlShortener)** — In-memory URL shortening API built with C# and ASP.NET Core.
+- **[MapsterLite](https://github.com/mohammad-ebrahimi-dev/MapsterLite)** — Lightweight .NET object mapper for matching public properties by name and type.
+
+## Technical Focus
+
+| Area | Technologies & practices |
+| :--- | :--- |
+| Backend | C#, .NET, ASP.NET Core, EF Core, Dapper |
+| Architecture | Clean Architecture, Microservices, CQRS, SOLID |
+| Data & infrastructure | SQL Server, Redis, Elasticsearch, Docker, Linux |
+
+---
+
+<p align="center"><sub>Dream · Build · Lead</sub></p>
